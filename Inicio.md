@@ -118,13 +118,7 @@ $$\Rightarrow \int_{0}^{T_0}\cos^2(n\omega_0 t)\,dt = \frac{T_0}{2}$$
 
 $$\int_0^{T_0} \sin(n\omega_0 t)\cos(m\omega_0 t)\,dt$$
 
-Usando: $\sin A \cos B = \fra
-<img width="1058" height="828" alt="Figura2" src="https://github.com/user-attachments/assets/5b27ccad-71e7-4d4f-bce6-1862e5b40c2f" />
-<img width="1361" height="837" alt="Figura4" src="https://github.com/user-attachments/assets/32432166-3446-4aba-907a-16ecda7cac05" />
-<img width="1356" height="822" alt="Figura5" src="https://github.com/user-attachments/assets/c916907b-dc63-4f68-b5e3-766759977343" />
-<img width="1087" height="554" alt="Figura11" src="https://github.com/user-attachments/assets/3c739832-f316-4705-ac6f-dbd3bc81015d" />
-<img width="1067" height="545" alt="Figura33" src="https://github.com/user-attachments/assets/269dae9e-f882-437e-bf59-0c3c14939b8e" />
-c{1}{2}[\sin(A+B) + \sin(A-B)]$
+Usando: $\sin A \cos B = \frac{1}{2}[\sin(A+B) + \sin(A-B)]$
 
 $$= \frac{1}{2}\int_0^{T_0} [\sin((n+m)\omega_0 t) + \sin((n-m)\omega_0 t)]\,dt$$
 
